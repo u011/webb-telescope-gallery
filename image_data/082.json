@@ -1,0 +1,16 @@
+{
+    "name": "Arp 107 (NIRCam and MIRI Image)",
+    "page_link": "https://webbtelescope.org/contents/media/images/2024/132/01J748WMFS1Q8PS725AXE8STVM?page=6",
+    "download_options": {
+        "Full Res (For Print), 10427 X 4161, TIF (60.68 MB)": "https://stsci-opo.org/STScI-01J7491C1RKA0QWQSNH5QDQR69.tif",
+        "Full Res (For Display), 10427 X 4161, PNG (51.32 MB)": "https://stsci-opo.org/STScI-01J7492J6AJFB5C8Z8P18T5C18.png",
+        "2000 X 798, PNG (2.37 MB)": "https://stsci-opo.org/STScI-01J7493CJ4ZG05R3TXKM6BE0S6.png",
+        "NIRCam Only Full Res (For Print), 10427 X 4161, TIF (58.69 MB)": "https://stsci-opo.org/STScI-01J74EPV17FRVDHE9N8B7K078X.tif",
+        "NIRCam Only Full Res (For Display), 10427 X 4161, PNG (50.28 MB)": "https://stsci-opo.org/STScI-01J74ER4KJVBP2VMZPJBA21DZS.png",
+        "NIRCam Only, 2000 X 798, PNG (2.31 MB)": "https://stsci-opo.org/STScI-01J74ES31ZTBKX21MMPVS91V1T.png"
+    },
+    "keywords": [
+        "Interacting Galaxies",
+        "Active Galaxies/Quasars"
+    ]
+}

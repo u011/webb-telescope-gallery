@@ -1,0 +1,19 @@
+{
+    "name": "North Ecliptic Pole Time Domain Field",
+    "page_link": "https://webbtelescope.org/contents/media/images/01GM3WVZFBH5S7Y6E0EXH1EH0Y?page=21",
+    "download_options": {
+        "Full Res (Main), 18828 X 6397, TIF (119.72 MB)": "https://stsci-opo.org/STScI-01GM3X2P11N78DZ35WWP2N9VBT.tif",
+        "Full Res (Main), 18828 X 6397, PNG (93.07 MB)": "https://stsci-opo.org/STScI-01GM3X4MK68SCHGHTA6AFTKKQN.png",
+        "(Main), 2000 X 680, PNG (1.29 MB)": "https://stsci-opo.org/STScI-01GM3X5WNHND26YH4SFB61M9F3.png",
+        "Full Res (Clean), 15166 X 6430, TIF (110.97 MB)": "https://stsci-opo.org/STScI-01GM3X70S6FQS086F8M93RNV2N.tif",
+        "Full Res (Clean), 15166 X 6430, PNG (85.82 MB)": "https://stsci-opo.org/STScI-01GM3XF0H6C64H2H09GQMDWGSF.png",
+        "(Clean), 2000 X 848, PNG (1.71 MB)": "https://stsci-opo.org/STScI-01GM3XG5GS003HFPN2N2GTWA6E.png",
+        "Full Res (Annotated), 18472 X 8290, TIF (146.51 MB)": "https://stsci-opo.org/STScI-01GM3XHPJ2TVSNY66HT0VSB18B.tif",
+        "Full Res (Annotated), 18472 X 8290, PNG (98.88 MB)": "https://stsci-opo.org/STScI-01GM3XNM0PJG2F95X36XX5F36W.png",
+        "(Annotated), 2000 X 898, PNG (2.16 MB)": "https://stsci-opo.org/STScI-01GM3XRRS86GGBW6GR1GNDN1NZ.png"
+    },
+    "keywords": [
+        "Deep Fields",
+        "Survey"
+    ]
+}

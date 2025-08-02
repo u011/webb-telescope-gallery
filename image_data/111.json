@@ -1,0 +1,20 @@
+{
+    "name": "JADES Transient Survey (NIRCam Image)",
+    "page_link": "https://webbtelescope.org/contents/media/images/2024/122/01HZME79CTNZZ054P6CG9FNFGB?page=8",
+    "download_options": {
+        "Annotated Full Res (For Print), 12081 X 8481, TIF (177.72 MB)": "https://stsci-opo.org/STScI-01HZMFSG5SK3VXR1X2VZWVGKGQ.tif",
+        "Annotated Full Res (For Display), 12081 X 8481, PNG (135.25 MB)": "https://stsci-opo.org/STScI-01HZMFYQ7K9GR4ZA93KYN0EGSJ.png",
+        "Annotated, 2000 X 1404, PNG (4.67 MB)": "https://stsci-opo.org/STScI-01HZMG3E2S48Y0PP97XGWQP670.png",
+        "Unannotated Full Res (For Print), 12081 X 8481, TIF (178.08 MB)": "https://stsci-opo.org/STScI-01HZMG5HDZ3NFC5R41QFS9HPED.tif",
+        "Unannotated Full Res (For Display), 12081 X 8481, PNG (135.33 MB)": "https://stsci-opo.org/STScI-01HZMG8MA6YVD0K54QB9GF2G9G.png",
+        "Unannotated, 2000 X 1404, PNG (4.64 MB)": "https://stsci-opo.org/STScI-01HZMGB05PA5NP7SNGPN7FC24F.png"
+    },
+    "keywords": [
+        "Cosmology",
+        "Distant Galaxies",
+        "First Galaxies",
+        "Galaxies",
+        "Galaxy Evolution",
+        "Galaxy Formation"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "Extended Groth Strip (Hubble)",
+    "page_link": "https://webbtelescope.org/contents/media/images/2020/37/4696-Image?page=34",
+    "download_options": {
+        "Full Res (For Print), 5600 X 40000, TIF (640.88 MB)": "https://stsci-opo.org/STScI-01EVSTAMKPWHJJE9E0NK4J6PA6.tif",
+        "Full Res (For Display), 5600 X 40000, PNG (480.89 MB)": "https://stsci-opo.org/STScI-01EVST7Z5CZ1D2G9Y9JNPSE9XD.png",
+        "Half Res, 2800 X 20000, PNG (104.28 MB)": "https://stsci-opo.org/STScI-01H5J2EEPEZR9CNYEY1JMCHA7C.png",
+        "Quarter Res, 1400 X 10000, PNG (23.69 MB)": "https://stsci-opo.org/STScI-01EVST7SEV8EQSS15HR671P2F9.png",
+        "560 X 4000, PNG (3.40 MB)": "https://stsci-opo.org/STScI-01EVST7R4CN40J0752FVZWMWGP.png"
+    },
+    "keywords": [
+        "Cosmology",
+        "Distant Galaxies"
+    ]
+}

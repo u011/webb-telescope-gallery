@@ -1,0 +1,20 @@
+{
+    "name": "ASPIRE Cosmic Filament (NIRCam Image)",
+    "page_link": "https://webbtelescope.org/contents/media/images/2023/124/01H3D6Q8FER9QM0229PKEB9TG2?page=17",
+    "download_options": {
+        "Annotated, Full Res (For Display), 4535 X 4066, PNG (25.80 MB)": "https://stsci-opo.org/STScI-01H3D70M71KMNV2YYFJECEN2XY.png",
+        "Annotated, Full Res (For Print), 4535 X 4066, TIF (32.34 MB)": "https://stsci-opo.org/STScI-01H3D7194F21CTYJS9CCE3D7EA.tif",
+        "Annotated, 2000 X 1793, PNG (4.87 MB)": "https://stsci-opo.org/STScI-01H3D73D606N8J46APZBYP5RAP.png",
+        "Unannotated, Full Res (For Display), 4535 X 4066, PNG (25.76 MB)": "https://stsci-opo.org/STScI-01H3D74NYBZ0P34Y49RA4MQP1D.png",
+        "Unannotated, Full Res (For Print), 4535 X 4066, TIF (32.33 MB)": "https://stsci-opo.org/STScI-01H3D7A2YKN8YDWNHHDMMM2CKC.tif",
+        "Unannotated, 2000 X 1793, PNG (4.86 MB)": "https://stsci-opo.org/STScI-01H3D7DKKMR2Y6ZBPJDF7ABGX7.png",
+        "NIRCam Modules A&B, Full Res (For Display), 10247 X 4196, PNG (52.07 MB)": "https://stsci-opo.org/STScI-01H3D7ECMD0PTGVXJ4MR9F5099.png",
+        "NIRCam Modules A&B, Full Res (For Print), 10247 X 4196, TIF (66.35 MB)": "https://stsci-opo.org/STScI-01H3D7GJW8NGKHKVJ3YWWH73A2.tif",
+        "NIRCam Modules A&B, 2000 X 819, PNG (1.70 MB)": "https://stsci-opo.org/STScI-01H3D7HETK2XBHBS20Q20VDJ3S.png"
+    },
+    "keywords": [
+        "Deep Fields",
+        "Distant Galaxies",
+        "Galaxy Clusters"
+    ]
+}

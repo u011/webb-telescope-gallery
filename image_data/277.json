@@ -1,0 +1,13 @@
+{
+    "name": "Webb Observations of HUDF (NIRCam Image)",
+    "page_link": "https://webbtelescope.org/contents/media/images/01GXE4A07MB2RG6GHDGF3CHHJ4?page=19",
+    "download_options": {
+        "Full Res (For Display), 10826 X 4946, PNG (55.62 MB)": "https://stsci-opo.org/STScI-01GXE4BEMMTJRBXCJHYKBKTQ96.png",
+        "Full Res (For Print), 10826 X 4946, TIF (77.18 MB)": "https://stsci-opo.org/STScI-01GXE4CKYN9TR4GAZM2ZDFFC25.tif",
+        "2000 X 914, PNG (1.89 MB)": "https://stsci-opo.org/STScI-01GXE4D7BK15A909A6EWSREBCZ.png"
+    },
+    "keywords": [
+        "Deep Fields",
+        "Hubble Ultra Deep Field"
+    ]
+}

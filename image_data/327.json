@@ -1,0 +1,25 @@
+{
+    "name": "Exoplanet WASP-39 b (Transmission Spectra)",
+    "page_link": "https://webbtelescope.org/contents/media/images/2022/060/01GJ3Q66DTT4HPMDCVNC9GXH5Y?page=22",
+    "download_options": {
+        "Combined Spectrum, Full Res (For Print), 3840 X 2356, TIF (4.01 MB)": "https://stsci-opo.org/STScI-01GJ3Q9KEF3HBCRVVBB5PTWD4F.tif",
+        "Combined Spectrum, Full Res (For Display), 3840 X 2356, PNG (3.62 MB)": "https://stsci-opo.org/STScI-01H32P2N5S5JQQZRM8VQT7MEYZ.png",
+        "Combined Spectrum, Full Res (For Display), 3840 X 2356, JPG (1.03 MB)": "https://stsci-opo.org/STScI-01GJ3QAA4HWFJV8REYD3XHDW9G.jpg",
+        "Combined Spectrum, Half Res (For Display), 1920 X 1178, JPG (385.92 KB)": "https://stsci-opo.org/STScI-01GJ3QAY6BC6K39Z50HSSDZ5MG.jpg",
+        "NIRISS Spectrum, Full Res (For Print), 3840 X 2356, TIF (3.11 MB)": "https://stsci-opo.org/STScI-01GJ3QC0J1963SBYN2E39R3RVD.tif",
+        "NIRISS Spectrum, Full Res (For Display), 3840 X 2356, JPG (804.43 KB)": "https://stsci-opo.org/STScI-01GJ3QCP7K9K9QKSEB36QH9H18.jpg",
+        "NIRISS Spectrum, Half Res (For Display), 1920 X 1178, JPG (291.57 KB)": "https://stsci-opo.org/STScI-01GJ3QDRP7XD68CACPC0BYSTSR.jpg",
+        "NIRCam Spectrum, Full Res (For Print), 3840 X 2356, TIF (3.54 MB)": "https://stsci-opo.org/STScI-01GJ3QF0Q9TQX1Y0JA62R6XARM.tif",
+        "NIRCam Spectrum, Full Res (For Display), 3840 X 2356, JPG (718.46 KB)": "https://stsci-opo.org/STScI-01GJ3QFWEJ7R31DJ4GK6PQ2NQM.jpg",
+        "NIRCam Spectrum, Half Res (For Display), 1920 X 1178, JPG (257.47 KB)": "https://stsci-opo.org/STScI-01GJ3QGE946TSNANH710P3XXKM.jpg",
+        "NIRSpec Spectrum, Full Res (For Print), 3840 X 2356, TIF (3.83 MB)": "https://stsci-opo.org/STScI-01GJ3QH90HDDF9XNT26R9B7S35.tif",
+        "NIRSpec Spectrum, Full Res (For Display), 3840 X 2356, JPG (856.01 KB)": "https://stsci-opo.org/STScI-01GJ3QJ3D40R3CP7HHPG69GX4M.jpg",
+        "NIRSpec Spectrum, Half Res (For Display), 1920 X 1178, JPG (313.78 KB)": "https://stsci-opo.org/STScI-01GJ3QJJPKPQF79K4R5GTVCGAD.jpg",
+        "PRISM Spectrum, Full Res (For Print), 3840 X 2356, TIF (3.71 MB)": "https://stsci-opo.org/STScI-01GJ3QKF9R9A6QM6NWJWSJ4ZN1.tif",
+        "PRISM Spectrum, Full Res (For Display), 3840 X 2356, JPG (868.02 KB)": "https://stsci-opo.org/STScI-01GJ3QM4VYYD68JPRB21AAT6Q5.jpg",
+        "PRISM Spectrum, Half Res (For Display), 1920 X 1178, JPG (324.45 KB)": "https://stsci-opo.org/STScI-01GJ3QMQJ19JWW4CW6M5GQ1F7J.jpg"
+    },
+    "keywords": [
+        "Exoplanets"
+    ]
+}
