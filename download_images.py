@@ -3,55 +3,65 @@ import os
 import json
 import requests
 import argparse
+import subprocess
 
 def download_image(json_file_path, output_dir):
-    """Reads a JSON file, finds the download link, and downloads the image."""
+    """Reads a JSON file, finds the download link, and downloads the image using curl."""
     with open(json_file_path, "r") as f:
         data = json.load(f)
 
-    # Find the "Full Res (For Display)" download link
     download_link = None
     download_key = None
+
+    # Search for "Full Res" links, excluding TIF and watermarked versions
     for key, value in data.get("download_options", {}).items():
-        if "Full Res (For Display)" in key:
+        if "Full Res" in key and "TIF" not in key and "watermarked" not in key:
             download_link = value
             download_key = key
             break
 
+    # Fallback to the first available link if no suitable "Full Res" link is found
     if not download_link:
-        print(f"No 'Full Res (For Display)' link found in {os.path.basename(json_file_path)}")
+        download_options = data.get("download_options", {})
+        if download_options:
+            # Get the first key-value pair
+            download_key, download_link = next(iter(download_options.items()))
+
+    if not download_link:
+        # No suitable link found, and no fallback available
         return
 
     # Construct the output filename
     image_name = data.get("name", "untitled").replace("/", "_")
     json_basename = os.path.splitext(os.path.basename(json_file_path))[0]
 
-    # Determine file extension
-    file_extension = ".png"  # Default as per user request
+    # Determine file extension based on the chosen download_key
+    file_extension = ".bin" # Default to a generic binary extension
     if "PNG" in download_key:
         file_extension = ".png"
     elif "JPG" in download_key:
         file_extension = ".jpg"
+    elif "TIF" in download_key:
+        file_extension = ".tif"
 
     output_filename = f"{json_basename}_{image_name}{file_extension}"
     output_path = os.path.join(output_dir, output_filename)
 
     # Check if the file already exists BEFORE downloading
     if os.path.exists(output_path):
-        print(f"Skipping existing file: {output_path}")
-        return
+        return # Skip silently if file exists
 
-    # Download the file
+    # Download the file using curl
     print(f"Downloading {download_link} to {output_path}...")
     try:
-        response = requests.get(download_link, stream=True)
-        response.raise_for_status()
-        with open(output_path, "wb") as f:
-            for chunk in response.iter_content(chunk_size=8192):
-                f.write(chunk)
-        print(f"Successfully downloaded {output_path}")
-    except requests.exceptions.RequestException as e:
-        print(f"Failed to download {download_link}: {e}")
+        # Use -L to follow redirects, -o to specify output file, -s for silent mode
+        command = ["curl", "-L", "-o", output_path, "-s", download_link]
+        result = subprocess.run(command, check=True, capture_output=True)
+        # No success message on purpose, as per user request
+    except subprocess.CalledProcessError as e:
+        print(f"Failed to download {download_link}: {e.stderr.decode().strip()}")
+    except Exception as e:
+        print(f"An unexpected error occurred while downloading {download_link}: {e}")
 
 def main():
     """Main function to parse arguments and trigger downloads."""
